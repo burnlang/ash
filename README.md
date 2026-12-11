@@ -1,5 +1,8 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/burnlang/burn/master/assets/logo.svg" alt="Burn logo" width="128">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
+        <img src="assets/lockup-light.svg" alt="ash" width="300">
+    </picture>
 </p>
 
 # ash
