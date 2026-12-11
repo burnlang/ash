@@ -19,6 +19,10 @@ ash start                            # run it
 ash build                            # build it into build/
 ```
 
+## Documentation
+
+Every command, versions, publishing and the package index: https://burn.opengl.tech/tooling/ash
+
 ## Install
 
 ash comes with the Burn toolchain:
@@ -105,7 +109,7 @@ Importing a package loads its `main` file. `import "github.com/you/colors/extra"
 
 ## Workspaces
 
-In a [workspace](https://burnlang.github.io/docs/tooling/packages#workspaces), ash works on the
+In a [workspace](https://burn.opengl.tech/tooling/packages#workspaces), ash works on the
 whole workspace at once:
 
 - `ash install`, `ash update`, `ash remove` and `ash sync` keep one `burn.lock` at the workspace root for every member.
